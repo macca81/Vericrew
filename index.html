@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VeriCrew | The New Standard for Maritime Identity</title>
+    <meta name="description" content="Digitizing the Merchant Navy on XRPL. Offline-first credential verification for Superyachts.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            900: '#0a192f', // Deepest Navy
+                            800: '#112240', // Lighter Navy
+                        },
+                        gold: {
+                            400: '#d4af37', // Classic Metallic Gold
+                            500: '#c5a028',
+                        },
+                        slate: {
+                            300: '#8892b0', // Muted Text
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        /* Custom Gradients & Animations */
+        body { background-color: #0a192f; color: #e6f1ff; }
+        .gold-gradient { background: linear-gradient(135deg, #d4af37 0%, #f3e5ab 50%, #d4af37 100%); }
+        .text-gradient { background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-image: linear-gradient(90deg, #d4af37, #f3e5ab); }
+        .glass-panel { background: rgba(17, 34, 64, 0.7); backdrop-filter: blur(10px); border: 1px solid rgba(212, 175, 55, 0.1); }
+    </style>
+</head>
+<body class="antialiased font-sans selection:bg-gold-400 selection:text-navy-900">
+
+    <nav class="fixed w-full z-50 bg-navy-900/90 backdrop-blur-md border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center gap-2">
+                    <div class="w-8 h-8 bg-gold-400 rounded-sm flex items-center justify-center text-navy-900 font-bold">V</div>
+                    <span class="text-2xl font-serif font-semibold tracking-wide text-white">Veri<span class="text-gold-400">Crew</span></span>
+                </div>
+                <div class="hidden md:flex space-x-8 text-sm font-medium text-slate-300">
+                    <a href="#features" class="hover:text-gold-400 transition">Features</a>
+                    <a href="#compliance" class="hover:text-gold-400 transition">Compliance</a>
+                    <a href="#technology" class="hover:text-gold-400 transition">Technology</a>
+                </div>
+                <a href="mailto:founder@vericrew.io?subject=Pilot%20Program%20Request" class="px-5 py-2.5 text-sm font-semibold text-navy-900 bg-gold-400 hover:bg-gold-500 rounded transition shadow-[0_0_15px_rgba(212,175,55,0.3)]">
+                    Request Access
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full max-w-7xl opacity-20 pointer-events-none">
+            <div class="absolute top-20 left-20 w-96 h-96 bg-blue-500 rounded-full blur-[128px]"></div>
+            <div class="absolute bottom-20 right-20 w-96 h-96 bg-gold-400 rounded-full blur-[128px]"></div>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-6 lg:px-8 text-center">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-navy-800 border border-gold-400/30 text-gold-400 text-xs tracking-widest uppercase mb-8">
+                <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+                Piloting Q3 2026
+            </div>
+            
+            <h1 class="text-5xl lg:text-7xl font-serif font-semibold text-white leading-tight mb-6">
+                The New Standard for <br />
+                <span class="text-gradient">Maritime Identity.</span>
+            </h1>
+            
+            <p class="text-lg lg:text-xl text-slate-300 max-w-2xl mx-auto mb-10 leading-relaxed">
+                Replaces paper binders with cryptographic proof. <br />
+                Instant, offline verification for the $300B Merchant Navy.
+            </p>
+
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="mailto:founder@vericrew.io" class="px-8 py-4 text-base font-bold text-navy-900 bg-gold-400 hover:bg-gold-500 rounded transition shadow-lg hover:scale-105 transform duration-200">
+                    Join the Pilot
+                </a>
+                <a href="#features" class="px-8 py-4 text-base font-bold text-gold-400 border border-gold-400/30 hover:border-gold-400 rounded transition bg-navy-800/50">
+                    Explore Features
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <div class="border-y border-white/5 bg-navy-800/30">
+        <div class="max-w-7xl mx-auto px-6 py-8 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            <div>
+                <p class="text-3xl font-bold text-white">30s</p>
+                <p class="text-xs text-slate-300 uppercase tracking-wider mt-1">Inspection Ready</p>
+            </div>
+            <div>
+                <p class="text-3xl font-bold text-white">100%</p>
+                <p class="text-xs text-slate-300 uppercase tracking-wider mt-1">Offline Capable</p>
+            </div>
+            <div>
+                <p class="text-3xl font-bold text-white">ISO</p>
+                <p class="text-xs text-slate-300 uppercase tracking-wider mt-1">20022 Compliant</p>
+            </div>
+            <div>
+                <p class="text-3xl font-bold text-white">FAL 5</p>
+                <p class="text-xs text-slate-300 uppercase tracking-wider mt-1">Auto-Generated</p>
+            </div>
+        </div>
+    </div>
+
+    <section id="features" class="py-24 bg-navy-900">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl lg:text-4xl font-serif font-semibold text-white mb-4">Built for the <span class="text-gold-400">Offline Ocean</span></h2>
+                <p class="text-slate-300 max-w-xl mx-auto">Maritime compliance doesn't stop when the satellite signal drops. VeriCrew is the only platform built "Offline-First".</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="glass-panel p-8 rounded-xl hover:-translate-y-2 transition duration-300">
+                    <div class="w-12 h-12 bg-navy-800 rounded-lg flex items-center justify-center text-2xl mb-6">⚓️</div>
+                    <h3 class="text-xl font-semibold text-white mb-3">The Captain's Dashboard</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        Say goodbye to Excel expiry lists. Monitor Safe Manning in real-time. If Port State Control boards, switch to "Inspection Mode" and print the full FAL 5 folder in 30 seconds.
+                    </p>
+                </div>
+
+                <div class="glass-panel p-8 rounded-xl hover:-translate-y-2 transition duration-300 border-gold-400/30 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 px-3 py-1 bg-gold-400 text-navy-900 text-xs font-bold uppercase rounded-bl">Core Tech</div>
+                    <div class="w-12 h-12 bg-navy-800 rounded-lg flex items-center justify-center text-2xl mb-6">📶</div>
+                    <h3 class="text-xl font-semibold text-white mb-3">Zero-Knowledge Verification</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        Verify a license is valid without calling the school. Our DID (Decentralized Identity) protocol uses the XRP Ledger to prove authenticity instantly, even in the middle of the Atlantic.
+                    </p>
+                </div>
+
+                <div class="glass-panel p-8 rounded-xl hover:-translate-y-2 transition duration-300">
+                    <div class="w-12 h-12 bg-navy-800 rounded-lg flex items-center justify-center text-2xl mb-6">📄</div>
+                    <h3 class="text-xl font-semibold text-white mb-3">FAL Automation</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        Don't type the same data six times. Auto-generate IMO FAL Forms 1, 4, 5, and 6 instantly based on the verified crew and guests currently onboard.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="technology" class="py-24 border-t border-white/5 relative">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 grid lg:grid-cols-2 gap-16 items-center">
+            <div>
+                <h2 class="text-3xl lg:text-4xl font-serif font-semibold text-white mb-6">Powered by <span class="text-blue-400">XRPL</span></h2>
+                <div class="space-y-6">
+                    <div class="flex gap-4">
+                        <div class="w-1 h-full bg-gold-400 rounded-full"></div>
+                        <div>
+                            <h4 class="text-white font-semibold text-lg">Self-Sovereign Identity (SSI)</h4>
+                            <p class="text-slate-300 text-sm mt-1">Crew members own their data. They carry their "Digital Wallet" from ship to ship. No more lost certificates.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="w-1 h-full bg-gray-700 rounded-full"></div>
+                        <div>
+                            <h4 class="text-white font-semibold text-lg">Immutable Audit Trails</h4>
+                            <p class="text-slate-300 text-sm mt-1">Every verification is cryptographically logged. Protect the vessel's insurance validity with an unchangeable history of compliance.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-navy-800 rounded-lg p-6 font-mono text-xs border border-white/10 shadow-2xl">
+                <div class="flex gap-2 mb-4">
+                    <div class="w-3 h-3 rounded-full bg-red-500"></div>
+                    <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+                    <div class="w-3 h-3 rounded-full bg-green-500"></div>
+                </div>
+                <div class="text-blue-300">const <span class="text-gold-400">verifyCredential</span> = async (did, proof) => {</div>
+                <div class="text-slate-300 pl-4">// Check ledger state offline</div>
+                <div class="text-blue-300 pl-4">if (<span class="text-purple-400">!internetConnection</span>) {</div>
+                <div class="text-white pl-8">return <span class="text-green-400">LocalResolver</span>.verify(proof);</div>
+                <div class="text-blue-300 pl-4">}</div>
+                <div class="text-blue-300 pl-4">const ledgerData = await <span class="text-blue-400">xrpl</span>.request(did);</div>
+                <div class="text-blue-300 pl-4">return <span class="text-gold-400">ledgerData.isValid</span>;</div>
+                <div class="text-blue-300">}</div>
+                
+                <div class="mt-4 pt-4 border-t border-white/5 text-green-400">
+                    > Output: <span class="font-bold">VERIFIED (Source: Bluewater Yachting)</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-navy-900 border-t border-white/10 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-2">
+                    <span class="text-2xl font-serif font-semibold text-white">Veri<span class="text-gold-400">Crew</span></span>
+                    <p class="text-slate-300 mt-4 text-sm max-w-xs">
+                        The operating system for maritime identity. Securing the global merchant fleet with decentralized technology.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2 text-sm text-slate-300">
+                        <li><a href="#" class="hover:text-gold-400">About</a></li>
+                        <li><a href="#" class="hover:text-gold-400">Roadmap</a></li>
+                        <li><a href="#" class="hover:text-gold-400">Partners</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Legal</h4>
+                    <ul class="space-y-2 text-sm text-slate-300">
+                        <li><a href="#" class="hover:text-gold-400">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-gold-400">Terms of Service</a></li>
+                        <li><a href="#" class="hover:text-gold-400">GDPR Compliance</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-slate-500">
+                <p>&copy; 2026 VeriCrew Ltd. All Rights Reserved.</p>
+                <div class="flex gap-4 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-white">Twitter / X</a>
+                    <a href="#" class="hover:text-white">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
